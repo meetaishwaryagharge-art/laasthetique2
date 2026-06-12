@@ -1,0 +1,608 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+ <title>Gallery - La Aesthetique | Skin, Hair & Laser Clinic</title>
+  <meta name="description" content="Explore our gallery of skin, hair, and laser treatments at La Aesthetique - acne care, pigmentation correction, PRP hair restoration, and aesthetic procedures.">
+  <link rel="icon" type="image/png" href="images/logo.png">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.css" rel="stylesheet">
+</head>
+<body>
+
+  <nav class="navbar navbar-expand-lg py-3 bg-transparent">
+    <div class="container">
+      <a class="navbar-brand d-flex align-items-center" href="index.html">
+        <img src="images/logo.png" alt="La Aesthetique - Skin, Hair & Laser" style="height:55px;">
+      </a>
+      <div class="collapse navbar-collapse justify-content-center">
+      <ul class="navbar-nav mx-auto mb-2 mb-lg-0">
+                        <li class="nav-item"><a class="nav-link" href="index.html">Home</a></li>                            
+                        <li class="nav-item"><a class="nav-link" href="about.html">About Us</a></li>
+                        <li class="nav-item"><a class="nav-link" href="service.html">Services</a></li>
+                        <li class="nav-item"><a class="nav-link" href="doctor.html">Doctor</a></li>
+                        <li class="nav-item"><a class="nav-link" href="gallery.html">Gallery</a></li>
+                        <li class="nav-item"><a class="nav-link" href="blog.html">Blog</a></li>
+                        <li class="nav-item"><a class="nav-link" href="contact.html">Contact Us</a></li>
+                    </ul>
+      </div>
+      <a href="#" class="btn btn-dark-emerald rounded-pill px-4 btn-sm text-white">Book Appointment <i class="fa-solid fa-arrow-right ms-1 small"></i></a>
+    </div>
+  </nav>
+
+  <header class="gallery-banner-section py-3">
+    <div class="container">
+      <div class="banner-green-card text-center text-white p-5 position-relative overflow-hidden">
+        <div class="banner-decor left-decor"></div>
+        <div class="banner-decor right-decor"></div>
+        <div class="position-relative z-1 py-4" data-aos="fade-up">
+          <h1 class="banner-title mb-2">Image gallery</h1>
+          <nav aria-label="breadcrumb">
+            <ol class="breadcrumb justify-content-center m-0">
+              <li class="breadcrumb-item"><a href="index.html" class="text-white text-opacity-75 text-decoration-none">Home</a></li>
+              <li class="breadcrumb-item text-white active" aria-current="page">Image Gallery</li>
+            </ol>
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <section class="gallery-grid-section py-5">
+    <div class="container my-3">
+      <div class="row g-4">
+        
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="gallery-item-card overflow-hidden shadow-sm" onclick="openLightbox('https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=500', 'Acne & pigmentation treatment session')">
+            <img src="https://images.unsplash.com/photo-1512290923902-8a9f81dc236c?auto=format&fit=crop&q=80&w=500" alt="Acne & pigmentation treatment session" class="gallery-img">
+            <div class="zoom-overlay"><i class="fa-solid fa-plus"></i></div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="gallery-item-card overflow-hidden shadow-sm" onclick="openLightbox('https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=500', 'Skin consultation and examination')">
+            <img src="https://images.unsplash.com/photo-1570172619644-dfd03ed5d881?auto=format&fit=crop&q=80&w=500" alt="Skin consultation and examination" class="gallery-img">
+            <div class="zoom-overlay"><i class="fa-solid fa-plus"></i></div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="gallery-item-card overflow-hidden shadow-sm" onclick="openLightbox('https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=500', 'Advanced laser hair reduction therapy')">
+            <img src="https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&q=80&w=500" alt="Advanced laser hair reduction therapy" class="gallery-img">
+            <div class="zoom-overlay"><i class="fa-solid fa-plus"></i></div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="gallery-item-card overflow-hidden shadow-sm" onclick="openLightbox('https://images.unsplash.com/photo-1590156546746-c589b11c650e?auto=format&fit=crop&q=80&w=500', 'Dermatologist consultation for skin profile')">
+            <img src="https://images.unsplash.com/photo-1590156546746-c589b11c650e?auto=format&fit=crop&q=80&w=500" alt="Dermatologist consultation for skin profile" class="gallery-img">
+            <div class="zoom-overlay"><i class="fa-solid fa-plus"></i></div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="gallery-item-card overflow-hidden shadow-sm" onclick="openLightbox('https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=500', 'Hydrafacial skin rejuvenation treatment')">
+            <img src="https://images.unsplash.com/photo-1629909613654-28e377c37b09?auto=format&fit=crop&q=80&w=500" alt="Hydrafacial skin rejuvenation treatment" class="gallery-img">
+            <div class="zoom-overlay"><i class="fa-solid fa-plus"></i></div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="gallery-item-card overflow-hidden shadow-sm" onclick="openLightbox('https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&q=80&w=500', 'Anti-ageing facial treatment application')">
+            <img src="https://images.unsplash.com/photo-1519699047748-de8e457a634e?auto=format&fit=crop&q=80&w=500" alt="Anti-ageing facial treatment application" class="gallery-img">
+            <div class="zoom-overlay"><i class="fa-solid fa-plus"></i></div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="0">
+          <div class="gallery-item-card overflow-hidden shadow-sm" onclick="openLightbox('https://images.unsplash.com/photo-1614859324967-bdf461fec769?auto=format&fit=crop&q=80&w=500', 'LED light therapy for skin rejuvenation')">
+            <img src="https://images.unsplash.com/photo-1614859324967-bdf461fec769?auto=format&fit=crop&q=80&w=500" alt="LED light therapy for skin rejuvenation" class="gallery-img">
+            <div class="zoom-overlay"><i class="fa-solid fa-plus"></i></div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="100">
+          <div class="gallery-item-card overflow-hidden shadow-sm" onclick="openLightbox('https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=500', 'PRP hair restoration procedure')">
+            <img src="https://images.unsplash.com/photo-1522335789203-aabd1fc54bc9?auto=format&fit=crop&q=80&w=500" alt="PRP hair restoration procedure" class="gallery-img">
+            <div class="zoom-overlay"><i class="fa-solid fa-plus"></i></div>
+          </div>
+        </div>
+
+        <div class="col-md-4 col-sm-6" data-aos="fade-up" data-aos-delay="200">
+          <div class="gallery-item-card overflow-hidden shadow-sm" onclick="openLightbox('https://images.unsplash.com/photo-1608248597481-496100c8c836?auto=format&fit=crop&q=80&w=500', 'Chemical peel and skin resurfacing')">
+            <img src="https://images.unsplash.com/photo-1608248597481-496100c8c836?auto=format&fit=crop&q=80&w=500" alt="Chemical peel and skin resurfacing" class="gallery-img">
+            <div class="zoom-overlay"><i class="fa-solid fa-plus"></i></div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Lightbox Modal for Gallery Images -->
+  <div class="lightbox-overlay" id="lightboxOverlay" onclick="closeLightbox(event)">
+    <div class="lightbox-content">
+      <button class="lightbox-close" onclick="closeLightbox(event)" aria-label="Close"><i class="fa-solid fa-xmark"></i></button>
+      <img src="" alt="" id="lightboxImage">
+      <p class="lightbox-caption" id="lightboxCaption"></p>
+    </div>
+  </div>
+
+<style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #fdf8f5; /* Warm, premium landing page ivory canvas background */
+  color: #333333;
+}
+
+.brand-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.4rem;
+  color: #1a3026;
+}
+
+/* --- Banner Header Component --- */
+.banner-green-card {
+  background-color: #1a3026; /* Brand signature deep forest green */
+  border-radius: 24px;
+}
+
+.banner-title {
+  font-family: 'Playfair Display', serif;
+  font-size: 2.5rem;
+  font-weight: 500;
+}
+
+.breadcrumb-item + .breadcrumb-item::before {
+  color: rgba(255, 255, 255, 0.4);
+}
+
+/* Botanical branch line-art details */
+.banner-decor {
+  position: absolute;
+  width: 120px;
+  height: 120px;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1'%3E%3Cpath d='M2 22C12 22 17 12 22 2M12 14c2-3 5-4 7-5M7 18c1-2 3-3 5-3'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.banner-decor.left-decor { top: 10px; left: 10px; }
+.banner-decor.right-decor { bottom: 10px; right: 10px; transform: rotate(180deg); }
+
+.btn-dark-emerald {
+  background-color: #1a3026;
+  border: none;
+  font-size: 0.85rem;
+  padding: 10px 24px;
+}
+
+/* --- Responsive Gallery Grid Items --- */
+.gallery-item-card {
+  position: relative;
+  height: 290px;
+  border-radius: 28px; /* Distinctive smooth heavy curved corners matching layout */
+  background-color: #eae1da;
+  cursor: pointer;
+}
+
+.gallery-img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+  transition: transform 0.4s cubic-bezier(0.25, 1, 0.5, 1);
+}
+
+/* Elegant hover-state zoom and pop interaction indicator overlay */
+.zoom-overlay {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(26, 48, 38, 0.4); /* Fades in matching brand green shade */
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: #ffffff;
+  font-size: 1.5rem;
+  opacity: 0;
+  transition: opacity 0.3s ease;
+}
+
+.gallery-item-card:hover .gallery-img {
+  transform: scale(1.05);
+}
+
+.gallery-item-card:hover .zoom-overlay {
+  opacity: 1;
+}
+
+/* --- Responsive Tuning Points --- */
+@media (max-width: 991.98px) {
+  .banner-title { font-size: 2rem; }
+  .gallery-item-card { height: 240px; border-radius: 20px; }
+}
+
+@media (max-width: 575.98px) {
+  .gallery-item-card { height: 280px; }
+}
+
+/* --- Lightbox Modal Styles --- */
+.lightbox-overlay {
+  display: none;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: rgba(16, 28, 24, 0.92);
+  z-index: 1060;
+  align-items: center;
+  justify-content: center;
+  padding: 20px;
+}
+
+.lightbox-overlay.active {
+  display: flex;
+}
+
+.lightbox-content {
+  position: relative;
+  max-width: 900px;
+  max-height: 90vh;
+  width: 100%;
+  text-align: center;
+}
+
+.lightbox-content img {
+  max-width: 100%;
+  max-height: 80vh;
+  border-radius: 16px;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.4);
+}
+
+.lightbox-caption {
+  color: #ffffff;
+  margin-top: 16px;
+  font-size: 0.95rem;
+  opacity: 0.85;
+}
+
+.lightbox-close {
+  position: absolute;
+  top: -50px;
+  right: 0;
+  background-color: rgba(255, 255, 255, 0.1);
+  border: 1px solid rgba(255, 255, 255, 0.3);
+  color: #ffffff;
+  width: 42px;
+  height: 42px;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  transition: background-color 0.2s ease, transform 0.2s ease;
+}
+
+.lightbox-close:hover {
+  background-color: #ffffff;
+  color: #1a3026;
+  transform: rotate(90deg);
+}
+
+@media (max-width: 575.98px) {
+  .lightbox-close { top: -46px; width: 38px; height: 38px; font-size: 1rem; }
+}
+</style>
+<footer class="footer-section py-5">
+    <div class="container container-dark-footer shadow p-4 p-md-5 position-relative overflow-hidden">
+      
+      <div class="footer-decor-branch bottom-left-branch d-none d-lg-block"></div>
+      <div class="footer-decor-branch top-right-branch d-none d-lg-block"></div>
+
+      <div class="row g-4 position-relative z-1 mb-5">
+        
+        <div class="col-lg-4 col-md-6">
+          <div class="footer-brand-wrap d-flex align-items-center mb-3">
+            <img src="images/logo.png" alt="La Aesthetique - Skin, Hair & Laser" style="height:50px; filter: brightness(0) invert(1);">
+          </div>
+          <p class="brand-tagline mb-4">
+            La Aesthetique combines advanced dermatology, hair restoration and laser technology with a personal touch for healthy, confident skin.
+          </p>
+          <form action="#" method="POST" class="newsletter-form-group d-flex align-items-center p-1 bg-white">
+            <input type="email" class="form-control border-0 px-3" placeholder="Enter your email" required aria-label="Email address for newsletter">
+            <button type="submit" class="btn btn-newsletter-submit d-flex align-items-center justify-content-center" aria-label="Subscribe">
+              <i class="fa-solid fa-arrow-right"></i>
+            </button>
+          </form>
+        </div>
+
+        <div class="col-lg-3 col-md-6 ps-lg-4">
+          <h5 class="column-heading mb-4">Contact Us</h5>
+          <div class="d-flex flex-column gap-3">
+            
+            <div class="contact-badge-item d-flex align-items-center">
+              <div class="contact-icon-sphere d-flex align-items-center justify-content-center me-3">
+                <i class="fa-solid fa-phone"></i>
+              </div>
+              <div>
+                <span class="badge-label d-block text-uppercase">For more information</span>
+                <span class="badge-data">(702) 555-0122</span>
+              </div>
+            </div>
+
+            <div class="contact-badge-item d-flex align-items-center">
+              <div class="contact-icon-sphere d-flex align-items-center justify-content-center me-3">
+                <i class="fa-solid fa-headset"></i>
+              </div>
+              <div>
+                <span class="badge-label d-block text-uppercase">Emergency toll free no</span>
+                <span class="badge-data">(219) 555-0114</span>
+              </div>
+            </div>
+
+          </div>
+        </div>
+
+        <div class="col-lg-3 col-md-6">
+          <h5 class="column-heading mb-4">Get In Touch</h5>
+          
+          <div class="mb-4">
+            <span class="touch-label d-block mb-1">Location</span>
+            <p class="touch-data m-0">La Aesthetique, Skin, Hair &<br>Laser Clinic, Nagpur, Maharashtra</p>
+          </div>
+
+          <div>
+            <span class="touch-label d-block mb-1">Email</span>
+            <a href="mailto:info@laaesthetique.com" class="touch-data text-decoration-none">info@laaesthetique.com</a>
+          </div>
+        </div>
+
+        <div class="col-lg-2 col-md-6">
+          <h5 class="column-heading mb-4">Quick Link</h5>
+          <ul class="list-unstyled footer-links-list d-flex flex-column gap-2 m-0">
+            <li><a href="#" class="text-decoration-none">Home</a></li>
+            <li><a href="#" class="text-decoration-none">About Us</a></li>
+            <li><a href="#" class="text-decoration-none">Our Services</a></li>
+            <li><a href="#" class="text-decoration-none">Client Reviews</a></li>
+          </ul>
+        </div>
+
+      </div>
+
+      <hr class="footer-divider-line mb-4">
+
+      <div class="row align-items-center justify-content-between g-3 position-relative z-1">
+        <div class="col-md-6 text-center text-md-start">
+          <p class="copyright-txt m-0">Copyright © 2025 All Rights Reserved.</p>
+        </div>
+        <div class="col-md-6">
+          <div class="d-flex align-items-center justify-content-center justify-content-md-end gap-3 social-wrap">
+            <span class="social-label text-uppercase fw-semibold me-2">Follow Us On Social</span>
+            <a href="#" class="social-icon-box d-flex align-items-center justify-content-center text-decoration-none" aria-label="Website"><i class="fa-solid fa-globe"></i></a>
+            <a href="#" class="social-icon-box d-flex align-items-center justify-content-center text-decoration-none" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+            <a href="#" class="social-icon-box d-flex align-items-center justify-content-center text-decoration-none" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </footer>
+  <style>
+    @import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400..700;1,400..700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap');
+
+body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  background-color: #fdf8f5;
+}
+
+/* Master Dark Green Container Panel */
+.container-dark-footer {
+  background-color: #1a3026; /* Signature deep forest emerald canvas */
+  border-radius: 32px;
+  color: #ffffff;
+}
+
+/* Column Title Typography */
+.column-heading {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #ffffff;
+}
+
+/* --- Column 1 components --- */
+.brand-logo-icon {
+  font-size: 1.5rem;
+  color: #ffffff;
+}
+
+.brand-logo-text {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.65rem;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+}
+
+.brand-tagline {
+  font-size: 0.9rem;
+  color: #cddbd1;
+  line-height: 1.5;
+}
+
+/* Newsletter capsule box fields */
+.newsletter-form-group {
+  border-radius: 14px;
+  width: 100%;
+  max-width: 320px;
+}
+
+.newsletter-form-group input {
+  font-size: 0.85rem;
+  color: #333333;
+  box-shadow: none !important;
+}
+
+.btn-newsletter-submit {
+  background-color: #1a3026;
+  color: #ffffff;
+  width: 40px;
+  height: 40px;
+  border-radius: 10px;
+  border: none;
+  font-size: 0.9rem;
+  transition: background-color 0.2s ease;
+}
+
+.btn-newsletter-submit:hover {
+  background-color: #274738;
+}
+
+/* --- Column 2: White Contact Badges Components --- */
+.contact-icon-sphere {
+  width: 44px;
+  height: 44px;
+  background-color: #ffffff;
+  color: #1a3026;
+  border-radius: 12px; /* Smooth card look matching brand design pattern */
+  font-size: 1rem;
+  flex-shrink: 0;
+}
+
+.badge-label {
+  font-size: 0.72rem;
+  color: #a4beab;
+  letter-spacing: 0.3px;
+}
+
+.badge-data {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+/* --- Column 3 components --- */
+.touch-label {
+  font-family: 'Playfair Display', serif;
+  font-size: 1.1rem;
+  font-weight: 500;
+  color: #ffffff;
+}
+
+.touch-data {
+  font-size: 0.9rem;
+  color: #cddbd1;
+  line-height: 1.4;
+}
+
+/* --- Column 4: Quick Links List --- */
+.footer-links-list a {
+  color: #cddbd1;
+  font-size: 0.9rem;
+  transition: color 0.2s ease, padding-left 0.2s ease;
+}
+
+.footer-links-list a:hover {
+  color: #ffffff;
+  padding-left: 2px;
+}
+
+/* --- Bottom Baseline Area --- */
+.footer-divider-line {
+  border-color: rgba(255, 255, 255, 0.12);
+  margin: 0;
+}
+
+.copyright-txt {
+  font-size: 0.85rem;
+  color: #a4beab;
+}
+
+.social-label {
+  font-size: 0.78rem;
+  color: #a4beab;
+  letter-spacing: 0.5px;
+}
+
+/* Social White Rounded Click boxes */
+.social-icon-box {
+  background-color: #ffffff;
+  color: #1a3026;
+  width: 36px;
+  height: 36px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  transition: transform 0.2s ease, background-color 0.2s ease, color 0.2s ease;
+}
+
+.social-icon-box:hover {
+  transform: translateY(-2px);
+  background-color: #a4beab;
+  color: #1a3026;
+}
+
+/* --- Line Art Foliage Accents Coordinates --- */
+.footer-decor-branch {
+  position: absolute;
+  width: 160px;
+  height: 160px;
+  opacity: 0.06;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='white' stroke-width='1'%3E%3Cpath d='M2 22C12 22 17 12 22 2M12 14c2-3 5-4 7-5M7 18c1-2 3-3 5-3'/%3E%3C/svg%3E");
+  background-size: contain;
+  background-repeat: no-repeat;
+}
+.footer-decor-branch.bottom-left-branch { bottom: 10px; left: 10px; }
+.footer-decor-branch.top-right-branch { top: 10px; right: 10px; transform: rotate(180deg); }
+
+/* --- Responsiveness Media Tweaks --- */
+@media (max-width: 991.98px) {
+  .newsletter-form-group { max-width: 100%; }
+  .social-wrap { justify-content: center !important; }
+}
+  </style>
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/aos/2.3.1/aos.js"></script>
+  <script>
+    AOS.init({
+      duration: 800,
+      easing: 'ease-out-cubic',
+      once: true,
+      offset: 80
+    });
+
+    function openLightbox(src, alt) {
+      const overlay = document.getElementById('lightboxOverlay');
+      const img = document.getElementById('lightboxImage');
+      const caption = document.getElementById('lightboxCaption');
+      img.src = src.replace('w=500', 'w=1200');
+      img.alt = alt;
+      caption.textContent = alt;
+      overlay.classList.add('active');
+      document.body.style.overflow = 'hidden';
+    }
+
+    function closeLightbox(event) {
+      const overlay = document.getElementById('lightboxOverlay');
+      if (event.target === overlay || event.target.closest('.lightbox-close')) {
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    }
+
+    document.addEventListener('keydown', function (e) {
+      if (e.key === 'Escape') {
+        const overlay = document.getElementById('lightboxOverlay');
+        overlay.classList.remove('active');
+        document.body.style.overflow = '';
+      }
+    });
+  </script>
+</body>
+</html>
